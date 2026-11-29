@@ -51,7 +51,7 @@
    },
    "optiscaler": {
     "failed": 38,
-    "worked": 178
+    "worked": 179
    },
    "renodx": {
     "failed": 1,
@@ -149,11 +149,11 @@
   "VULKAN/dlss": {
    "bridge": {
     "failed": 6,
-    "worked": 1
+    "worked": 2
    },
    "feeder": {
     "failed": 4,
-    "worked": 1
+    "worked": 2
    },
    "uplift": {
     "failed": 0,
@@ -487,9 +487,17 @@
    }
   },
   "621.40": {
-   "optiscaler": {
+   "bridge": {
     "failed": 0,
     "worked": 1
+   },
+   "feeder": {
+    "failed": 0,
+    "worked": 1
+   },
+   "optiscaler": {
+    "failed": 0,
+    "worked": 2
    },
    "standalone": {
     "failed": 0,
@@ -4963,6 +4971,21 @@
     }
    }
   },
+  "primerecomp.exe": {
+   "drivers": {
+    "621.40": {
+     "failed": 0,
+     "worked": 1
+    }
+   },
+   "name": "primerecomp",
+   "routes": {
+    "bridge": {
+     "failed": 0,
+     "worked": 1
+    }
+   }
+  },
   "projectzomboid64.exe": {
    "drivers": {
     "617.42": {
@@ -5687,6 +5710,10 @@
     "617.42": {
      "failed": 0,
      "worked": 1
+    },
+    "621.40": {
+     "failed": 0,
+     "worked": 1
     }
    },
    "measured": {
@@ -5700,7 +5727,7 @@
    "routes": {
     "optiscaler": {
      "failed": 0,
-     "worked": 1
+     "worked": 2
     },
     "upstream": {
      "failed": 0,
@@ -6132,6 +6159,21 @@
     "standalone": {
      "failed": 1,
      "worked": 0
+    }
+   }
+  },
+  "superodysseyrecomp.exe": {
+   "drivers": {
+    "621.40": {
+     "failed": 0,
+     "worked": 1
+    }
+   },
+   "name": "super-odyssey-pc-recomp",
+   "routes": {
+    "feeder": {
+     "failed": 0,
+     "worked": 1
     }
    }
   },
@@ -7042,6 +7084,6 @@
    }
   }
  },
- "generated": "2026-11-28T12:58:58Z",
- "reports": 720
+ "generated": "2026-11-29T13:22:57Z",
+ "reports": 723
 }
