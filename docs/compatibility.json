@@ -3,7 +3,7 @@
   "DX11/dlss": {
    "bridge": {
     "failed": 3,
-    "worked": 15
+    "worked": 16
    },
    "optiscaler": {
     "failed": 0,
@@ -11,7 +11,7 @@
    },
    "renodx": {
     "failed": 0,
-    "worked": 1
+    "worked": 2
    }
   },
   "DX11/none": {
@@ -55,7 +55,7 @@
    },
    "renodx": {
     "failed": 1,
-    "worked": 16
+    "worked": 17
    },
    "standalone": {
     "failed": 0,
@@ -441,7 +441,7 @@
   "621.14": {
    "bridge": {
     "failed": 0,
-    "worked": 2
+    "worked": 3
    },
    "feeder": {
     "failed": 1,
@@ -506,6 +506,10 @@
   },
   "621.47": {
    "optiscaler": {
+    "failed": 0,
+    "worked": 2
+   },
+   "renodx": {
     "failed": 0,
     "worked": 2
    }
@@ -1869,6 +1873,21 @@
    "name": "DARK SOULS\u2122: REMASTERED",
    "routes": {
     "standalone": {
+     "failed": 0,
+     "worked": 1
+    }
+   }
+  },
+  "dawnofwar4.exe": {
+   "drivers": {
+    "621.14": {
+     "failed": 0,
+     "worked": 1
+    }
+   },
+   "name": "Warhammer 40,000: Dawn of War IV",
+   "routes": {
+    "bridge": {
      "failed": 0,
      "worked": 1
     }
@@ -4308,13 +4327,21 @@
     "617.14": {
      "failed": 1,
      "worked": 0
+    },
+    "621.47": {
+     "failed": 0,
+     "worked": 1
     }
    },
-   "name": "Mass Effect - LE",
+   "name": "Mass Effect\u2122 Legendary Edition",
    "routes": {
     "bridge": {
      "failed": 1,
      "worked": 0
+    },
+    "renodx": {
+     "failed": 0,
+     "worked": 1
     }
    }
   },
@@ -5119,6 +5146,10 @@
     "621.01": {
      "failed": 0,
      "worked": 1
+    },
+    "621.47": {
+     "failed": 0,
+     "worked": 1
     }
    },
    "name": "Red Dead Redemption",
@@ -5130,6 +5161,10 @@
     "optiscaler": {
      "failed": 0,
      "worked": 2
+    },
+    "renodx": {
+     "failed": 0,
+     "worked": 1
     }
    }
   },
@@ -7170,6 +7205,6 @@
    }
   }
  },
- "generated": "2026-12-04T12:43:32Z",
- "reports": 732
+ "generated": "2026-12-05T14:31:06Z",
+ "reports": 735
 }
